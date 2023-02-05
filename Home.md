@@ -1,3 +1,3 @@
 # 😎 Hello JAVA! 😎
-### introduce myself
+### Introduce Myself
 [자기소개]
